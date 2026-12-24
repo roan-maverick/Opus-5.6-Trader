@@ -6,6 +6,8 @@ People see a chart as candles. Claude Opus 5.6 works best with exact numbers, no
 
 Open source · MIT license · Pine Script v6 · No repainting
 
+![Claude Opus 5.6 Indicator on a BTCUSD 1h chart](docs/images/chart.png)
+
 ![Architecture of the Claude Opus 5.6 Indicator](docs/images/architecture.png)
 
 ---
@@ -163,8 +165,6 @@ The example files are illustrative, not live market data or a real trade.
 ---
 
 ## What you see on the chart
-
-![Claude Opus 5.6 Indicator on a BTCUSD 1h chart](docs/images/chart.png)
 
 | Element | What it shows |
 |---|---|
