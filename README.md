@@ -164,6 +164,8 @@ The example files are illustrative, not live market data or a real trade.
 
 ## What you see on the chart
 
+![Claude Opus 5.6 Indicator on a BTCUSD 1h chart](docs/images/chart.png)
+
 | Element | What it shows |
 |---|---|
 | **Opus Readout panel** | A clean signal card: LONG, SHORT or WAIT, regime, scores, confluence, the open trade with its live R multiple, and market context |
