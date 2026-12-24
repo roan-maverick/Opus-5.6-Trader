@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 · 2026-12-24
+
+- Maintenance release.
+
 ## 1.0.0 · 2026-12-24
 
 - First release of the Claude Opus 5.6 Indicator: the AI Agent Lens engine, line for line, built for Claude Opus 5.6.

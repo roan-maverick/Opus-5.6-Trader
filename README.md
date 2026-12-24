@@ -6,7 +6,7 @@ People see a chart as candles. Claude Opus 5.6 works best with exact numbers, no
 
 Open source · MIT license · Pine Script v6 · No repainting
 
-![People see candles. Claude Opus 5.6 reads this.](docs/images/candle-to-json.png)
+![Architecture of the Claude Opus 5.6 Indicator](docs/images/architecture.png)
 
 ---
 

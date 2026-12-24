@@ -75,16 +75,16 @@ bool   showRegimeBg   = input.bool(false, "Shade background by regime", group = 
 // ═════════════════════════════════════════════════════════════════════════════
 // COLORS
 // ═════════════════════════════════════════════════════════════════════════════
-color C_BULL   = #00E676
-color C_BEAR   = #FF5252
-color C_NEUT   = #787B86
-color C_WARN   = #FFD740
-color C_CYAN   = #00E5FF
-color C_PURPLE = #B388FF
-color C_BG     = #0B0E14
-color C_HEAD   = #161B26
-color C_SECT   = #121621
-color C_TEXT   = #E0E3EB
+color C_BULL   = #2EBD85
+color C_BEAR   = #F6465D
+color C_NEUT   = #8A8F98
+color C_WARN   = #F2C14E
+color C_CYAN   = #D97757
+color C_PURPLE = #9B87F5
+color C_BG     = #0D0D0F
+color C_HEAD   = #1A1A1E
+color C_SECT   = #141417
+color C_TEXT   = #ECEAE4
 
 // ═════════════════════════════════════════════════════════════════════════════
 // CORE CALCULATIONS
@@ -507,15 +507,15 @@ f_title(string s) =>
 f_aligned(int a, int b, int c, int d, int e) =>
     (a >= 12 ? 1 : 0) + (b >= 12 ? 1 : 0) + (c >= 12 ? 1 : 0) + (d >= 12 ? 1 : 0) + (e >= 12 ? 1 : 0)
 
-color P_BG    = #0E1117
-color P_LINE  = #1C2230
-color P_KEY   = #8B93A7
-color P_VAL   = #E6E9EF
+color P_BG    = #111113
+color P_LINE  = #222226
+color P_KEY   = #9A968E
+color P_VAL   = #EDEAE4
 
 string PANEL_SIZE = f_size(panelSizeIn)
 string HERO_SIZE  = panelSizeIn == "Tiny" ? size.normal : size.large
 int    PANEL_ROWS = 14
-var table panel = table.new(f_pos(panelPosIn), 2, PANEL_ROWS, bgcolor = P_BG, frame_color = #232A3A, frame_width = 1, border_color = P_LINE, border_width = 1)
+var table panel = table.new(f_pos(panelPosIn), 2, PANEL_ROWS, bgcolor = P_BG, frame_color = #2A2A2F, frame_width = 1, border_color = P_LINE, border_width = 1)
 
 f_cell(int c, int r, string txt, color tc, color bg, string sz, string halign) =>
     table.cell(panel, c, r, txt, text_color = tc, bgcolor = bg, text_halign = halign, text_size = sz)
@@ -538,7 +538,7 @@ if showPanel and barstate.islast
 
     // Hero: the one thing to know
     string hero = tSide == 1 ? "LONG   " + str.tostring(longScore) : tSide == -1 ? "SHORT   " + str.tostring(shortScore) : "WAIT"
-    color heroBg = tSide == 1 ? C_BULL : tSide == -1 ? C_BEAR : #1A1F2B
+    color heroBg = tSide == 1 ? C_BULL : tSide == -1 ? C_BEAR : #1C1C20
     color heroTc = tSide == 1 ? #06140C : tSide == -1 ? color.white : P_VAL
     string sub = tSide != 0 ? (tStatus == "ACTIVE" ? "Setup active" : "Setup active · " + f_title(tStatus)) : lead >= scoreThreshold - 15 ? (longLeads ? "Long" : "Short") + " building · " + str.tostring(lead) + " of " + str.tostring(scoreThreshold) : "No confluence yet"
     color regimeCol = regime == "TREND_UP" ? C_BULL : regime == "TREND_DOWN" ? C_BEAR : regime == "HIGH_VOLATILITY" ? C_WARN : P_VAL
